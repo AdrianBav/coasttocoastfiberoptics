@@ -7,3 +7,16 @@
 Icon?
 ehthumbs.db
 Thumbs.db
+
+# Laravel
+/.env
+/.env.*
+!/.env.example
+/vendor
+/node_modules
+/.phpunit.cache
+/.phpunit.result.cache
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
